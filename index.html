@@ -1,0 +1,181 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="Css/bootstrap.min.css" />
+    <link rel="stylesheet" href="Css/all.min.css" />
+    <link rel="stylesheet" href="Css/Style.css" />
+    <title>My Weather</title>
+  </head>
+  <body>
+    <div class="site-content">
+      <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container py-5">
+          <a
+            class="navbar-brand d-flex justify-content-center align-items-center gap-3"
+            href="#"
+          >
+            <img
+              src="./images/logo@2x.png"
+              class="logo-img"
+              alt="cloud image logo"
+            />
+            <div class="logo-header">
+              <h1 class="site-title">Weather</h1>
+              <small class="site-desc">tagline goes here</small>
+            </div>
+          </a>
+          <button
+            class="navbar-toggler bg-white"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse text-center"
+            id="navbarSupportedContent"
+          >
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a
+                  class="nav-link text-white active"
+                  aria-current="page"
+                  href="#"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item px-3">
+                <a class="nav-link text-white" href="#">News</a>
+              </li>
+              <li class="nav-item px-3">
+                <a class="nav-link text-white" href="#">Live cameras</a>
+              </li>
+              <li class="nav-item px-3">
+                <a class="nav-link text-white" href="#">Photos</a>
+              </li>
+              <li class="nav-item px-3">
+                <a class="nav-link text-white" href="/contact">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <!-- .site-header -->
+
+      <div
+        class="hero"
+        data-bg-image="./images/banner.png"
+        style="background-image: url('./images/banner.png')"
+      >
+        <div class="container">
+          <form class="find-location">
+            <input
+              type="text"
+              placeholder="Find your location..."
+              id="searchInput"
+            />
+            <input type="button" value="Find" id="submit" />
+          </form>
+        </div>
+      </div>
+
+      <div class="forecast-table">
+        <div class="container">
+          <div class="forecast-container" id="forecast">
+            <div class="today forecast" id="today">
+              <div
+                class="forecast-header d-flex justify-content-between"
+                id="today"
+              >
+                <div class="day">Saturday</div>
+                <div class="date">5 July</div>
+              </div>
+              <!-- forecast-header -->
+              <div class="forecast-content" id="current">
+                <div class="location">Cairo Airport</div>
+                <div class="degree">
+                  <div class="num">30.5<sup>o</sup>C</div>
+
+                  <div class="forecast-icon">
+                    <img
+                      src="https://cdn.weatherapi.com/weather/64x64/night/113.png"
+                      alt=""
+                      width="90"
+                    />
+                  </div>
+                </div>
+                <div class="custom text-info mb-3">Clear</div>
+                <span class="fs-6"
+                  ><img
+                    src="./images/icon-umberella.png"
+                    alt=""
+                    class="mx-2"
+                  />20%</span
+                >
+                <span class="fs-6"
+                  ><img
+                    src="./images/icon-wind.png"
+                    alt=""
+                    class="mx-2"
+                  />18km/h</span
+                >
+                <span class="fs-6"
+                  ><img
+                    src="./images/icon-compass.png"
+                    alt=""
+                    class="mx-2"
+                  />East</span
+                >
+              </div>
+            </div>
+
+            <div id="forecast" class="forecast darkened">
+              <div class="forecast-header">
+                <div class="day">Sunday</div>
+              </div>
+              <!-- .forecast-header -->
+              <div class="forecast-content" id="secdDay">
+                <div class="forecast-icon mb-4">
+                  <img
+                    src="https://cdn.weatherapi.com/weather/64x64/day/113.png"
+                    alt=""
+                    width="48"
+                  />
+                </div>
+                <div class="degree">31.6<sup>o</sup>C</div>
+                <small>28.4<sup>o</sup></small>
+                <div class="custom my-5 text-info">Sunny</div>
+              </div>
+            </div>
+
+            <div id="forecast" class="forecast">
+              <div class="forecast-header">
+                <div class="day">Monday</div>
+              </div>
+              <!-- .forecast-header -->
+              <div class="forecast-content" id="thirdDay">
+                <div class="forecast-icon mb-4">
+                  <img
+                    src="https://cdn.weatherapi.com/weather/64x64/day/113.png"
+                    alt=""
+                    width="48"
+                  />
+                </div>
+                <div class="degree">36.3<sup>o</sup>C</div>
+                <small>33.7<sup>o</sup></small>
+                <div class="custom my-5 text-info">Sunny</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
